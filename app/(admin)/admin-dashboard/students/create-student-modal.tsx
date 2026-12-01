@@ -64,7 +64,7 @@ export default function CreateStudentModal() {
         </TooltipContent>
       </Tooltip>
 
-      <DialogContent className="data-[state=open]:zoom-in-0! flex h-full max-w-full flex-col rounded-none px-3 py-4 data-[state=open]:duration-200 sm:max-w-138 sm:h-auto md:max-h-[85vh] md:max-w-165 lg:max-w-185 sm:rounded-md md:p-6">
+      <DialogContent className="data-[state=open]:zoom-in-0! flex h-full max-w-full flex-col rounded-none px-3 py-4 data-[state=open]:duration-200 sm:max-w-138 overflow-hidden sm:h-auto sm:max-h-[90vh] md:max-h-[85vh] md:max-w-165 lg:max-w-185 sm:rounded-md md:p-6">
         <DialogHeader className="m-0 space-y-0 p-0  mb-22! sm:mb-10! md:mb-0!">
           <DialogTitle className="text-center md:text-left">
             <span
@@ -82,7 +82,7 @@ export default function CreateStudentModal() {
           </RippleButton> */}
         </DialogHeader>
 
-        <div className="-mt-20 sm:mt-0">
+        <div className="-mt-20 flex min-h-0 flex-1 flex-col sm:mt-0">
           <CreateStudentModalTabs />
         </div>
       </DialogContent>

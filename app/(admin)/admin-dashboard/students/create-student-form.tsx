@@ -11,7 +11,6 @@ import { useCreateStudent } from "@/hooks/use-students";
 import { toast } from "sonner";
 import { useEffect, useMemo } from "react";
 import { useModalStore } from "@/store/modalStore";
-import { ScrollArea } from "@/components/ui/scroll-area";
 import StudentFormLocationSelect from "./student-form-location-select";
 import { Spinner } from "@/components/ui/spinner";
 
@@ -91,9 +90,9 @@ export default function CreateStudentForm() {
   };
 
   return (
-    <div className="space-y-2">
+    <div className="flex min-h-0 flex-1 flex-col gap-2">
       <form
-        className="space-y-2"
+        className="flex min-h-0 flex-1 flex-col gap-2"
         onSubmit={handleSubmit(onSubmit)}
         onKeyDown={(e) => {
           if (e.key === "Enter" && !(e.target instanceof HTMLTextAreaElement)) {
@@ -101,7 +100,7 @@ export default function CreateStudentForm() {
           }
         }}
       >
-        <ScrollArea className="mt-0 h-[55vh] w-full rounded-md border p-3 sm:max-h-[75hv] sm:h-auto md:max-h-[70vh]">
+        <div className="min-h-0 w-full flex-1 overflow-y-auto rounded-md border p-3">
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 mb-2.5">
             <Field data-invalid={!!errors.firstName}>
               <FieldLabel className="text-[13px] font-bold text-[#777]">
@@ -249,10 +248,10 @@ export default function CreateStudentForm() {
               )}
             </Field>
           </div>
-        </ScrollArea>
+        </div>
 
         {error && (
-          <div className="rounded border-l-4 border-red-400 bg-red-50 p-4">
+          <div className="shrink-0 rounded border-l-4 border-red-400 bg-red-50 p-4">
             <div className="flex">
               <div className="ml-3">
                 <p className="text-[14px] font-medium tracking-wide text-red-700">
@@ -263,7 +262,7 @@ export default function CreateStudentForm() {
           </div>
         )}
 
-        <DialogFooter className="mt-2">
+        <DialogFooter className="mt-2 shrink-0">
           <Button
             type="button"
             variant="outline"
