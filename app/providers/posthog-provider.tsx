@@ -34,3 +34,4 @@ if (typeof window !== "undefined" && isProduction && token) {
 export function NextHogProvider({ children }: { children: React.ReactNode }) {
   return <PostHogProvider client={posthog}>{children}</PostHogProvider>;
 }
+  
