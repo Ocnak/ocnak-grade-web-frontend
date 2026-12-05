@@ -4,6 +4,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 @AGENTS.md
 
+## Library documentation
+
+When answering questions about libraries or frameworks, use Context7 to look up current documentation before responding.
+
 ## Commands
 
 Package manager is **pnpm**.
